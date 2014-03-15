@@ -1,4 +1,4 @@
-oTranscribe is used all over the world by people transcribing in many different languages. It's really important that they can use oTranscribe in their native languages.
+oTranscribe is used all over the world by people transcribing in many different languages. It's really important that they can use the app in their native language.
 
 Unfortunately, I only know English (and some very basic Japanese), so I would like to ask for your help in translating oTranscribe's interface.
 
