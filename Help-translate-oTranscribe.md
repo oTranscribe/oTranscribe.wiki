@@ -33,7 +33,7 @@ press | As featured on | Appears above a list of publications that have featured
 twitter | Follow @oTranscribe | A link to the oTranscribe Twitter account.
 credit | Created by | The credit at the bottom of the page next to the Twitter account. Appears as: "Created by Elliot Bentley."
 choose-file | Choose audio (or video) file | A button that brings up a file selection window, where the user picks which file to transcribe.
-formats | Your browser supports [xxx] audio files and [yyy] video files. | Lists the filetypes supported by the user's browser. The [xxx] and [yyy] are dynamically replaced.  You may need to <a href="http://media.io">convert your file.</a>
+formats | Your browser supports [xxx] audio files and [yyy] video files. You may need to <a href="http://media.io">convert your file.</a> | Lists the filetypes supported by the user's browser. The [xxx] and [yyy] are dynamically replaced.
 format-warn | Your browser does not support [file-format] files. Switch to a different browser or <a href="http://media.io">convert your file</a> to another format.. | A warning that appears when the user attempts to use a filetype not supported by their browser.
 wordcount       | words | Used to describe the number of individual words in the document. For example: "1028 words".
 export          | Export | The label for a button that bring up the file export panel.
