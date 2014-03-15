@@ -9,3 +9,39 @@ In return, you will be credited on oTranscribe.com and the GitHub repo. (But **n
 
 - **If you're a technical person:** Fork this repo and edit [data.ini](https://github.com/oTranscribe/oTranscribe/blob/i18n/data.ini), where all translation data is kept. Copy the English-language section, rewrite it in your language and then add it to the bottom of the file. When you're done, open a new pull request so I can check and approve it.
 - **If you're not a technical person:** Email [otranscribe@elliotbentley.com](mailto:otranscribe@elliotbentley.com) and I'll talk you through the process.
+
+
+### Message contexts
+
+Variable | English default | Description
+---|---|---
+help | Help | A button that takes the user to a support/FAQ page.
+lead | A free web app to take the pain out of transcribing recorded interviews. | A promotional, descriptive tagline to go on the homepage.
+start-loading | Loading... | Appears on the start button before the application has fully loaded.
+start-ready | Start transcribing | Appears on the start button when the application has fully loaded.
+mobile-warning | oTranscribe works on desktop computers only. | A warning that appears when a user visits oTranscribe on a mobile device.
+old-browser-warning | Your browser does not appear to support some HTML5 features necessary for oTranscribe to run correctly. Please switch to a modern desktop browser.  | A warning that appears when a user visits oTranscribe from an old browser.
+promo-1.innerHTML | <strong>No more switching</strong> between Quicktime and Word. | Part of the homepage promo text.
+promo-2.innerHTML | <strong>Pause, rewind and fast-forward</strong> without taking your hands off the keyboard. | Part of the homepage promo text.
+promo-3.innerHTML | <strong>Interactive timestamps</strong> to navigate through your transcript with. | Part of the homepage promo text.
+promo-4.innerHTML | <strong>Automatically saved</strong> to your browser's storage every second. | Part of the homepage promo text.
+promo-5.innerHTML | <strong>Private</strong> - your audio file and transcript never leave your computer. | Part of the homepage promo text.
+promo-6.innerHTML | <strong>Export</strong> to Markdown, plain text and Google Docs. | Part of the homepage promo text.
+promo-7.innerHTML | <strong>Video file support</strong> with integrated player. | Part of the homepage promo text.
+promo-8.innerHTML | <strong><a href="https://github.com/otranscribe/otranscribe">Open source</a></strong> under the MIT license. | Part of the homepage promo text.
+press | As featured on | Appears above a list of publications that have featured oTranscribe.
+twitter | Follow @oTranscribe | A link to the oTranscribe Twitter account.
+credit | Created by | The credit at the bottom of the page next to the Twitter account. Appears as: "Created by Elliot Bentley."
+choose-file | Choose audio (or video) file | A button that brings up a file selection window, where the user picks which file to transcribe.
+formats | Your browser supports [xxx] audio files and [yyy] video files. | Lists the filetypes supported by the user's browser. The [xxx] and [yyy] are dynamically replaced.  You may need to <a href="http://media.io">convert your file.</a>
+format-warn | Your browser does not support [file-format] files. Switch to a different browser or <a href="http://media.io">convert your file</a> to another format.. | A warning that appears when the user attempts to use a filetype not supported by their browser.
+wordcount       | words | Used to describe the number of individual words in the document. For example: "1028 words".
+export          | Export | The label for a button that bring up the file export panel.
+export-download | Download transcript as... | The heading for a menu of file download options.
+export-markdown | Markdown (.md) | A label for a button that exports the transcript as a Markdown file.
+export-text     | Plain text (.txt) | A label for a button that exports the transcript as a plain text file.
+export-send     | Send transcript to... | The heading for a menu of options for sending the transcript to another service (eg. Google Drive).
+sign-in         | Sign in | A button that, when clicked, provides the user with a username/password form for an external service.
+send-drive      | Sending to Drive... | A message that appears while the transcript is being exported to Google Drive.
+open-drive      | Open in Drive | A button that, when clicked, opens the file in Google Drive.
+file-name       | Transcript exported | The name of the exported file, with the date and time appended later. For example: "Transcript exported Sat, 15 Mar 2014 16:30:22 GMT".
