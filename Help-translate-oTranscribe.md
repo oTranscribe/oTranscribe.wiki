@@ -1,11 +1,13 @@
 oTranscribe is used all over the world by people transcribing in many different languages. It's really important that they can use the app in their native language. Unfortunately, I only know English (and some very basic Japanese), so I would like to ask for your help in translating oTranscribe's interface.
 
-In return, you will be credited on oTranscribe.com and the GitHub repo. (But **not** paid - oTranscribe is a non-commercial project.)
+In return, you will be credited on oTranscribe.com and the GitHub repo. (But **not** paid - oTranscribe is a non-commercial project.) You'll also have my eternal gratitude :)
+
+My plan is to get a small number of initial translations completed and tested before releasing them to the public. I'd be incredibly thankful if you could provide your help.
 
 -- Elliot Bentley, oTranscribe developer
 
 
-### How to translate
+### How to contribute your translation
 
 - **If you're a technical person:** Fork the [`l10n` branch](https://github.com/oTranscribe/oTranscribe/tree/l10n) of this repo, then create a new copy of the `english.ini` file in the [`l10n` folder](https://github.com/oTranscribe/oTranscribe/tree/l10n/l10n). Translate this new file in your language using the context guide below, and add the appropriate [ISO code](http://en.wikipedia.org/wiki/ISO_639-1) to the top. When you're done, open a new pull request so I can check and approve it.
 - **If you're not a technical person:** Even if the above made no sense to you, I'd still like your help! Email [otranscribe@elliotbentley.com](mailto:otranscribe@elliotbentley.com) and I'll talk you through the process.
