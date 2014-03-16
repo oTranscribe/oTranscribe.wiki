@@ -2,7 +2,7 @@ oTranscribe is used all over the world by people transcribing in many different 
 
 In return, you will be credited on oTranscribe.com and the GitHub repo. (But **not** paid - oTranscribe is a non-commercial project.) You'll also have my eternal gratitude :)
 
-My plan is to get a small number of initial translations completed and tested before releasing them to the public. I'd be incredibly thankful if you could provide your help. If you have any questions, don't hesitate to contact me at [otranscribe@elliotbentley.com](otranscribe@elliotbentley.com).
+My plan is to get a small number of initial translations completed and tested before releasing them to the public. I'd be incredibly thankful if you could provide your help. If you have any questions, don't hesitate to contact me at [otranscribe@elliotbentley.com](mailto:otranscribe@elliotbentley.com).
 
 -- Elliot Bentley, oTranscribe developer
 
