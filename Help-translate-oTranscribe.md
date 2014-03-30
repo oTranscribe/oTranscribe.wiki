@@ -47,3 +47,9 @@ sign-in         | Sign in | A button that, when clicked, provides the user with 
 send-drive      | Sending to Drive... | A message that appears while the transcript is being exported to Google Drive.
 open-drive      | Open in Drive | A button that, when clicked, opens the file in Google Drive.
 file-name       | Transcript exported | The name of the exported file, with the date and time appended later. For example: "Transcript exported Sat, 15 Mar 2014 16:30:22 GMT".
+speed | speed | The label on the "speed" button next to play/FF/rewind etc.
+last-file | Last file: | Appears below the input button with the name of the last audio/video file opened. For example: "Last file: recording.mp3".
+d-txt1.innerHTML | Enter your transcript here…  | Default document text (on first ever load up) - line 1
+d-txt2.innerHTML | Quick tips: | Default document text (on first ever load up) - line 2
+d-txt3.innerHTML | `- <em>Ctrl+I</em> adds <em>italic</em> formatting and <b>Ctrl+B</b> adds <b>bold</b> formatting.` | Default document text (on first ever load up) - line 3
+d-txt4.innerHTML | - Press ESC to play/pause, and Ctrl+J to insert the current timestamp. | Default document text (on first ever load up) - line 4
