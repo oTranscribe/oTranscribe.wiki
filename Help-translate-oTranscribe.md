@@ -53,3 +53,16 @@ d-txt1.innerHTML | Enter your transcript here…  | Default document text (on fi
 d-txt2.innerHTML | Quick tips: | Default document text (on first ever load up) - line 2
 d-txt3.innerHTML | - <em>Ctrl+I</em> adds <em>italic</em> formatting and <b>Ctrl+B</b> adds <b>bold</b> formatting. | Default document text (on first ever load up) - line 3
 d-txt4.innerHTML | - Press ESC to play/pause, and Ctrl+J to insert the current timestamp. | Default document text (on first ever load up) - line 4
+export-otr          | oTranscribe format | A label for a button that exports the transcript as an oTranscribe file.
+choose-youtube      | or YouTube video | A button that brings up a URL input window, where the user picks which YouTube video to transcribe.
+youtube-instrux     | Enter YouTube video URL: | The text label that goes above the YouTube video URL input box.
+youtube-error       | Please enter a valid YouTube URL. For example: https://www.youtube.com/watch?v=dQw4w9WgXcQ | An error message which appears when an invalid YouTube URL is submitted.
+history-button      | history | The label for a button that bring up the backup panel.
+import-button       | import | The label for a button that bring up the (oTranscribe) file import box.
+history-title       | Transcript history | The big title of the backup panel.
+history-instrux     | A copy of your work is saved every five minutes. Backups are not stored for very long. Press Ctrl+S to save at any time. | The smaller instructions for the backup panel.
+today               | Today | Used in date stamps of backups less than 24 hours old.
+yesterday           | Yesterday | Used in date stamps of backups between 24 and 48 hours old.
+restore-button      | restore | A button which, when clicked, restores a specific backup to the main text field.
+no-backups          | No backups found. | A message that appears when no backups are present.
+more-backups        | Load older backups | A button which, when clicked, loads additional backups into the backup panel.
