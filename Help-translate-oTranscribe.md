@@ -9,7 +9,7 @@ A small number of initial translations have been completed, and I'd love to add 
 
 ### How to contribute your translation
 
-- **If you're a technical person:** Fork the [`l10n` branch](https://github.com/oTranscribe/oTranscribe/tree/l10n) of this repo, then create a new copy of the `english.ini` file in the [`l10n` folder](https://github.com/oTranscribe/oTranscribe/tree/l10n/l10n). Translate this new file in your language using the context guide below, and add the appropriate [ISO code](http://en.wikipedia.org/wiki/ISO_639-1) to the top. When you're done, open a new pull request so I can check and approve it.
+- **If you're a technical person:** Fork the [`l10n` branch](https://github.com/oTranscribe/oTranscribe/tree/l10n) of this repo, then create a new copy of the `english.ini` file in the [`l10n` folder](https://github.com/oTranscribe/oTranscribe/tree/l10n/src/l10n). Translate this new file in your language using the context guide below, and add the appropriate [ISO code](http://en.wikipedia.org/wiki/ISO_639-1) to the top. When you're done, open a new pull request so I can check and approve it.
 - **If you're not a technical person:** Even if the above made no sense to you, I'd still like your help! Email [otranscribe@elliotbentley.com](mailto:otranscribe@elliotbentley.com) and I'll talk you through the process.
 
 
