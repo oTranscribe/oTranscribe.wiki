@@ -66,3 +66,6 @@ yesterday           | Yesterday | Used in date stamps of backups between 24 and 
 restore-button      | restore | A button which, when clicked, restores a specific backup to the main text field.
 no-backups          | No backups found. | A message that appears when no backups are present.
 more-backups        | Load older backups | A button which, when clicked, loads additional backups into the backup panel.
+backup-clear | Your browser local storage was full, so some older oTranscribe backups have been cleared. |
+backup-error | oTranscribe encountered a problem while saving. Please make sure to back up your work manually. |
+restore-error | The backup could not be restored. |
