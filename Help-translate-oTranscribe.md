@@ -60,7 +60,7 @@ youtube-error       | Please enter a valid YouTube URL. For example: https://www
 history-button      | history | The label for a button that bring up the backup panel.
 import-button       | import | The label for a button that bring up the (oTranscribe) file import box.
 history-title       | Transcript history | The big title of the backup panel.
-history-instrux     | A copy of your work is saved every five minutes. Backups are not stored for very long. Press Ctrl+S to save at any time. | The smaller instructions for the backup panel.
+history-instrux-v2  | A copy of your work is saved every five minutes. Only 100 backups are retained. Press Ctrl+S to save at any time. | The smaller instructions for the backup panel.
 today               | Today | Used in date stamps of backups less than 24 hours old.
 yesterday           | Yesterday | Used in date stamps of backups between 24 and 48 hours old.
 restore-button      | restore | A button which, when clicked, restores a specific backup to the main text field.
