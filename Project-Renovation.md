@@ -16,7 +16,5 @@ These are known omissions that will gradually be added back in.
   - Google Drive
   - OTR
 - Import OTR files
-- Reset button
-- Show 'About' page
 - YouTube
 - Offline support
