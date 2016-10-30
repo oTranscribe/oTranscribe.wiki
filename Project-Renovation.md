@@ -1,4 +1,6 @@
-The `renovation` branch of this repository contains an experimental version of oTranscribe, rewritten for stability and future maintainability in mind.
+The `renovation` branch of this repository contains an experimental version of oTranscribe, rewritten to make it more maintainable and easier to add new features to. For now, it's missing many features of the version at oTranscribe.com (see below for the full list).
+
+You can find the latest build at [http://otranscriberenovation.nfshost.com](http://otranscriberenovation.nfshost.com). If you find a bug or a missing feature, please email otranscribe@elliotbentley.com with details.
 
 ## Missing features
 
