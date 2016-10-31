@@ -6,9 +6,8 @@ You can find the latest build at [http://otranscriberenovation.nfshost.com](http
 
 These are known omissions that will gradually be added back in.
 
-- Formatting keyboard shortcuts
 - History
-  - Full history
+  - Full history (5-min snapshots)
   - History panel
 - Export
   - Interface
