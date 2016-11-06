@@ -9,6 +9,7 @@ These are known omissions that will gradually be added back in.
 - History
   - Full history (5-min snapshots)
   - History panel
+- Google Drive export
 - Import OTR files
 - YouTube
 - Offline support
