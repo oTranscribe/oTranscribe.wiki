@@ -12,4 +12,3 @@ These are known omissions that will gradually be added back in.
 - Google Drive export
 - Import OTR files
 - YouTube
-- Offline support
