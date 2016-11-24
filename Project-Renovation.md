@@ -7,4 +7,3 @@ You can find the latest build at [http://otranscriberenovation.nfshost.com](http
 These are known omissions that will gradually be added back in.
 
 - Google Drive export
-- Uploaded video file
