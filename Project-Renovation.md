@@ -6,8 +6,5 @@ You can find the latest build at [http://otranscriberenovation.nfshost.com](http
 
 These are known omissions that will gradually be added back in.
 
-- History
-  - Full history (5-min snapshots)
-  - History panel
 - Google Drive export
-- YouTube
+- Uploaded video file
